@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber Punk Hero</title>
+    <style>
+      body {
+        margin: 0;
+        background: #000;
+        color: #fff;
+        font-family: Arial, sans-serif;
+      }
+
+      .hero {
+        padding: 40px 20px;
+      }
+
+      .hero-container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        min-height: 600px;
+        position: relative;
+      }
+
+      .hero-wordmark {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 120px;
+        font-weight: bold;
+        color: #fff;
+        opacity: 0.1;
+        pointer-events: none;
+        user-select: none;
+      }
+
+      .side {
+        max-width: 300px;
+        color: #cfcfcf;
+      }
+
+      .side-title,
+      .eyebrow {
+        font-size: 20px;
+        color: #fff;
+        margin: 0 0 10px 0;
+      }
+
+      .dot {
+        display: inline-block;
+        width: 8px;
+        height: 8px;
+        border-radius: 50%;
+        background: #fff;
+        margin-right: 8px;
+      }
+
+      .accent {
+        display: block;
+        width: 120px;
+        height: 4px;
+        background: orange;
+        margin: 10px 0;
+        border-radius: 10px;
+      }
+
+      .side p {
+        font-size: 16px;
+        line-height: 1.5;
+        margin: 0;
+      }
+
+      .character img {
+        width: 400px;
+        height: auto;
+        display: block;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.6);
+      }
+
+      .btn {
+        display: inline-block;
+        margin-top: 15px;
+        padding: 12px 20px;
+        border-radius: 30px;
+        font-weight: bold;
+        text-decoration: none;
+        color: #000;
+        background: linear-gradient(90deg, #ff6a00, #ffb000);
+        box-shadow: 0 6px 15px rgba(255, 128, 0, 0.3);
+      }
+
+      /* Responsive */
+      @media (max-width: 900px) {
+        .hero-container {
+          flex-direction: column;
+          text-align: center;
+        }
+        .hero-wordmark {
+          font-size: 60px;
+        }
+        .side {
+          max-width: 100%;
+        }
+        .character img {
+          width: 260px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <section class="hero">
+      <div class="hero-container">
+        <p class="hero-wordmark">Cyber Punk</p>
+
+        <div class="side left">
+          <h2 class="side-title">
+            <span class="dot"></span> Stories &amp; Lore
+          </h2>
+          <span class="accent"></span>
+          <p>Dive into compelling narratives set in a dystopian future.</p>
+        </div>
+
+        <div class="character">
+          <img src="./src/assets/" alt="Cyberpunk character" />
+        </div>
+
+        <div class="side right">
+          <h2 class="eyebrow">EVENTS AND <br /><strong>UPDATES</strong></h2>
+          <p>
+            Explore the high-tech, low-life world where the lines between
+            humanity and machinery blur.
+          </p>
+          <a href="#" class="btn">Read More</a>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
